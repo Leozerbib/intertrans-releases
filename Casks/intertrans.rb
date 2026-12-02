@@ -1,6 +1,6 @@
 cask "intertrans" do
-  version "1.4.0"
-  sha256 "cada7f4ec958cf8cf22c622df0f6e6f2ff6c1b7ab59e2cab8d6883c67c85227a"
+  version "1.5.0"
+  sha256 "1e86ee6b4ed8d3f096ab35af057df41c528afcb82163a5e7558b0e3c07592118"
 
   url "https://github.com/Leozerbib/intertrans-releases/releases/download/v#{version}/Intertrans-#{version}.zip"
   name "Intertrans"

@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
-  "build": 13,
-  "tag": "v1.4.0",
-  "url": "https://github.com/Leozerbib/intertrans-releases/releases/download/v1.4.0/Intertrans-1.4.0.zip",
-  "sha256": "cada7f4ec958cf8cf22c622df0f6e6f2ff6c1b7ab59e2cab8d6883c67c85227a",
-  "taille": 13777952,
+  "version": "1.5.0",
+  "build": 16,
+  "tag": "v1.5.0",
+  "url": "https://github.com/Leozerbib/intertrans-releases/releases/download/v1.5.0/Intertrans-1.5.0.zip",
+  "sha256": "1e86ee6b4ed8d3f096ab35af057df41c528afcb82163a5e7558b0e3c07592118",
+  "taille": 13798453,
   "macosMinimum": "14.0",
   "bundleId": "app.intertrans.mac",
   "certificatSHA1": "E7916CA05308A3F56AFA2915DA52DBF3C531E7BF",
-  "publieLe": "2026-12-01T20:51:28Z"
+  "publieLe": "2026-12-02T11:27:27Z"
 }
